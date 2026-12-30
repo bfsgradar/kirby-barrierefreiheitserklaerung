@@ -37,7 +37,7 @@ Mehrsprachige Websites: Englische Seiten bekommen die englischen Texte, alle and
 'bfsgradar.barrierefreiheitserklaerung.sprache' => 'en',
 ```
 
-Eigenes Aussehen: Snippet nach `site/snippets/blocks/bfsg-erklaerung.php` kopieren und anpassen. Die Texte liest es aus dem Ordner `texte` des Plugins, passen Sie den Pfad in der Kopie an.
+Eigenes Aussehen: Snippet nach `site/snippets/blocks/bfsg-erklaerung.php` kopieren und anpassen.
 
 ## Entscheidungen im Code
 

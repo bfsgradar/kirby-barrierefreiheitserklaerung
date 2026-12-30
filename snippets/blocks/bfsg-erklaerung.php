@@ -14,7 +14,7 @@ if ($datum === false) {
 }
 
 $sprache = kirby()->language()?->code() ?? option('bfsgradar.barrierefreiheitserklaerung.sprache', 'de');
-$texte = require dirname(__DIR__, 2) . '/texte/' . (str_starts_with(strtolower((string) $sprache), 'en') ? 'en' : 'de') . '.php';
+$texte = require kirby()->plugin('bfsgradar/barrierefreiheitserklaerung')->root() . '/texte/' . (str_starts_with(strtolower((string) $sprache), 'en') ? 'en' : 'de') . '.php';
 $t = fn (string $name): string => esc($texte[$name]);
 $zeilen = fn (string $feld): string => nl2br(esc($wert($feld)), false);
 
