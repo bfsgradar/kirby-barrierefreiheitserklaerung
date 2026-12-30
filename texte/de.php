@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'geltung' => 'Diese Erklärung gilt für die Website {website} und die darüber angebotene Dienstleistung von {unternehmen}.',
+    'recht_de' => 'Sie enthält die Informationen nach § 14 Barrierefreiheitsstärkungsgesetz (BFSG) in Verbindung mit Anlage 3 BFSG.',
+    'recht_at' => 'Sie enthält die Informationen über die Konformität der Dienstleistung nach dem österreichischen Barrierefreiheitsgesetz (BaFG).',
+    'leistung' => 'Beschreibung der Dienstleistung',
+    'umsetzung' => 'Wie wir die Barrierefreiheitsanforderungen erfüllen',
+    'umsetzung_standard' => 'Wir orientieren uns an der europäischen Norm EN 301 549 und den Web Content Accessibility Guidelines (WCAG) 2.1 auf Konformitätsstufe AA. Unser Ziel ist, dass sich die Website per Tastatur und mit gängigen Hilfstechnologien bedienen und im Browser vergrößern lässt.',
+    'stand' => 'Stand der Vereinbarkeit',
+    'stand_teil' => 'Diese Website ist mit den Anforderungen teilweise vereinbar.',
+    'stand_voll' => 'Diese Website ist mit den Anforderungen vollständig vereinbar.',
+    'stand_nicht' => 'Diese Website ist mit den Anforderungen nicht vereinbar.',
+    'barrieren' => 'Nicht barrierefreie Inhalte',
+    'kontakt' => 'Feedback und Kontakt',
+    'kontakt_text' => 'Sind Ihnen Barrieren aufgefallen? Kontaktieren Sie uns:',
+    'email' => 'E-Mail',
+    'telefon' => 'Telefon',
+    'behoerde' => 'Marktüberwachungsbehörde',
+    'behoerde_de' => 'Marktüberwachungsstelle der Länder für die Barrierefreiheit von Produkten und Dienstleistungen (MLBF), Carl-Miller-Straße 6, 39112 Magdeburg, www.mlbf-barrierefrei.de',
+    'behoerde_at' => 'Sozialministeriumservice, Landesstelle Oberösterreich, Abteilung OÖ6 – Marktüberwachung digitale Barrierefreiheit, Gruberstraße 63, 4021 Linz, marktueberwachung-bafg@sozialministeriumservice.gv.at',
+    'datum' => 'Stand der Erklärung',
+    'datum_format' => 'd.m.Y',
+    'hinweis' => 'Nach dem kostenlosen Muster von BFSG-Radar',
+];

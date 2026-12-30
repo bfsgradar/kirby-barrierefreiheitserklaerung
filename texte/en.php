@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'geltung' => 'This statement applies to the website {website} and the service offered there by {unternehmen}.',
+    'recht_de' => 'It provides the information required by section 14 of the German Accessibility Strengthening Act (BFSG) in conjunction with Annex 3 BFSG.',
+    'recht_at' => 'It provides the information on the conformity of the service required by the Austrian Accessibility Act (BaFG).',
+    'leistung' => 'Description of the service',
+    'umsetzung' => 'How we meet the accessibility requirements',
+    'umsetzung_standard' => 'We follow the European standard EN 301 549 and the Web Content Accessibility Guidelines (WCAG) 2.1 at conformance level AA. Our aim is that the website can be used with a keyboard and common assistive technologies and can be enlarged in the browser.',
+    'stand' => 'Conformance status',
+    'stand_teil' => 'This website partially meets the requirements.',
+    'stand_voll' => 'This website fully meets the requirements.',
+    'stand_nicht' => 'This website does not meet the requirements.',
+    'barrieren' => 'Content that is not accessible',
+    'kontakt' => 'Feedback and contact',
+    'kontakt_text' => 'Have you noticed a barrier? Please contact us:',
+    'email' => 'Email',
+    'telefon' => 'Phone',
+    'behoerde' => 'Market surveillance authority',
+    'behoerde_de' => 'Marktüberwachungsstelle der Länder für die Barrierefreiheit von Produkten und Dienstleistungen (MLBF), Carl-Miller-Straße 6, 39112 Magdeburg, Germany, www.mlbf-barrierefrei.de',
+    'behoerde_at' => 'Sozialministeriumservice, Landesstelle Oberösterreich, Abteilung OÖ6 – Marktüberwachung digitale Barrierefreiheit, Gruberstraße 63, 4021 Linz, Austria, marktueberwachung-bafg@sozialministeriumservice.gv.at',
+    'datum' => 'Last updated',
+    'datum_format' => 'Y-m-d',
+    'hinweis' => 'Based on the free template by BFSG-Radar',
+];

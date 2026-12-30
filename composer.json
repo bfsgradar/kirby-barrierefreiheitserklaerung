@@ -1,0 +1,27 @@
+{
+    "name": "bfsgradar/kirby-barrierefreiheitserklaerung",
+    "description": "Barrierefreiheitserklärung nach § 14 BFSG für Kirby: Block mit den Angaben nach Anlage 3 BFSG (auch BaFG, Österreich). German accessibility statement for businesses (European Accessibility Act).",
+    "type": "kirby-plugin",
+    "license": "GPL-2.0-or-later",
+    "keywords": ["kirby", "kirby-cms", "kirby-plugin", "barrierefreiheitserklärung", "barrierefreiheit", "bfsg", "bafg", "accessibility statement", "european accessibility act", "wcag"],
+    "homepage": "https://bfsgradar.de/tools/barrierefreiheitserklaerung-generator?utm_source=kirby#kirby",
+    "authors": [
+        {
+            "name": "BFSG-Radar",
+            "homepage": "https://bfsgradar.de"
+        }
+    ],
+    "support": {
+        "docs": "https://bfsgradar.de/tools/barrierefreiheitserklaerung-generator?utm_source=kirby#kirby",
+        "issues": "https://github.com/bfsgradar/kirby-barrierefreiheitserklaerung/issues"
+    },
+    "require": {
+        "php": ">=8.1",
+        "getkirby/composer-installer": "^1.2"
+    },
+    "config": {
+        "allow-plugins": {
+            "getkirby/composer-installer": true
+        }
+    }
+}

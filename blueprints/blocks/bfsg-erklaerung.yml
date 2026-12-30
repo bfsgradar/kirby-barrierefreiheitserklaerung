@@ -1,0 +1,157 @@
+name:
+  de: "Barrierefreiheitserklärung (BFSG)"
+  en: "Accessibility statement (BFSG)"
+icon: check
+label: "{{ website }}"
+fields:
+  land:
+    type: select
+    label:
+      de: "Rechtsgrundlage"
+      en: "Legal basis"
+    help:
+      de: "Bestimmt, welches Gesetz und welche Behörde die Erklärung nennt."
+      en: "Determines the law and the authority named in the statement."
+    width: 1/2
+    options:
+      de:
+        de: "Deutschland: BFSG (Behörde: MLBF)"
+        en: "Germany: BFSG (authority: MLBF)"
+      at:
+        de: "Österreich: BaFG (Behörde: Sozialministeriumservice)"
+        en: "Austria: BaFG (authority: Sozialministeriumservice)"
+    default: de
+    required: true
+  website:
+    type: text
+    label:
+      de: "Website"
+      en: "Website"
+    help:
+      de: "Zum Beispiel www.ihre-firma.de"
+      en: "For example www.example.org"
+    required: true
+    width: 1/2
+  leistung:
+    type: textarea
+    label:
+      de: "Beschreibung der Dienstleistung"
+      en: "Description of the service"
+    help:
+      de: "In einfacher Sprache: was Sie anbieten, wie bestellt oder gebucht, bezahlt und geliefert wird."
+      en: "In plain language: what you offer, how customers order or book, how they pay and receive it."
+    required: true
+    buttons: false
+  umsetzung:
+    type: textarea
+    label:
+      de: "Wie Sie die Anforderungen erfüllen (optional)"
+      en: "How you meet the requirements (optional)"
+    help:
+      de: "Leer: Die Erklärung nennt als Maßstab EN 301 549 und WCAG 2.1 AA. Lassen Sie das Feld nur leer, wenn das stimmt."
+      en: "If empty, the statement says that you follow EN 301 549 and WCAG 2.1 AA. Only leave it empty if that is true."
+    buttons: false
+  stand:
+    type: select
+    label:
+      de: "Stand der Vereinbarkeit"
+      en: "Conformance status"
+    help:
+      de: "„Vollständig“ nur nach einer kompletten Prüfung, automatisch und von Hand. Stehen unten Barrieren, erscheint statt „vollständig“ immer „teilweise“."
+      en: "Choose “fully” only after a complete automated and manual test. If barriers are listed below, the statement says “partially” instead of “fully”."
+    width: 1/2
+    options:
+      teil:
+        de: "teilweise vereinbar"
+        en: "partially met"
+      voll:
+        de: "vollständig vereinbar"
+        en: "fully met"
+      nicht:
+        de: "nicht vereinbar"
+        en: "not met"
+    default: teil
+    required: true
+  datum:
+    type: date
+    label:
+      de: "Stand der Erklärung (Datum)"
+      en: "Date of the statement"
+    help:
+      de: "Wann Sie die Angaben zuletzt geprüft haben. Ändert sich nicht von selbst."
+      en: "When you last checked the details. It does not change by itself."
+    required: true
+    width: 1/2
+  barrieren:
+    type: textarea
+    label:
+      de: "Bekannte Barrieren, eine pro Zeile"
+      en: "Known barriers, one per line"
+    help:
+      de: "Verständlich beschreiben, am besten mit Termin für die Behebung. Einen Teil davon findet der kostenlose automatische Check auf bfsgradar.de."
+      en: "Describe them so that visitors understand them, ideally with a date for the fix. A free automated check at bfsgradar.de finds some of them."
+    buttons: false
+  unternehmen:
+    type: text
+    label:
+      de: "Unternehmen"
+      en: "Company"
+    help:
+      de: "Name wie im Impressum."
+      en: "Name as in the legal notice."
+    required: true
+    width: 1/2
+  anschrift:
+    type: text
+    label:
+      de: "Anschrift"
+      en: "Postal address"
+    help:
+      de: "Straße, Postleitzahl und Ort."
+      en: "Street, postcode and town."
+    required: true
+    width: 1/2
+  email:
+    type: email
+    label:
+      de: "E-Mail für Rückmeldungen zu Barrieren"
+      en: "Email address for feedback on barriers"
+    help:
+      de: "An diese Adresse melden Besucher Barrieren."
+      en: "Visitors report barriers to this address."
+    required: true
+    width: 1/2
+  telefon:
+    type: text
+    label:
+      de: "Telefon (optional)"
+      en: "Phone (optional)"
+    help:
+      de: "Ein zweiter Kontaktweg."
+      en: "A second way to contact you."
+    width: 1/2
+  stufe:
+    type: select
+    label:
+      de: "Ebene der Zwischenüberschriften"
+      en: "Level of the subheadings"
+    help:
+      de: "Eine Ebene unter der Überschrift, die darüber steht. Unter dem Seitentitel (H1) also H2."
+      en: "One level below the heading above it, so H2 below the page title (H1)."
+    width: 1/2
+    options:
+      h2: H2
+      h3: H3
+      h4: H4
+    default: h2
+    required: true
+  hinweis:
+    type: toggle
+    label:
+      de: "Link zu BFSG-Radar zeigen"
+      en: "Show a link to BFSG-Radar"
+    help:
+      de: "Freiwillig, klein unter der Erklärung. Ab Werk aus."
+      en: "Voluntary, small, below the statement. Off by default."
+    width: 1/2
+    default: false
